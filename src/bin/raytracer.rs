@@ -1,4 +1,4 @@
-//! Project 1: The Rust Renderer -- main binary.
+//! Project 1: The Rust Renderer - main binary.
 //!
 //! Run: cargo run --bin raytracer
 //! Test: cargo test --bin raytracer
@@ -73,7 +73,7 @@ mod tests {
     #[test]
     fn ray_misses_sphere_entirely() {
         let sphere = unit_sphere_at_origin();
-        // Aimed far off to the side -- should miss a radius-1 sphere.
+        // Aimed far off to the side - should miss a radius-1 sphere.
         let ray = Ray::new(Vec3::new(0.0, 10.0, 0.0), Vec3::new(0.0, 0.0, -1.0));
         assert!(ray_sphere_intersect(&ray, &sphere).is_none());
     }

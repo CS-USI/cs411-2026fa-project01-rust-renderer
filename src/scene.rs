@@ -1,4 +1,4 @@
-//! Project 1: The Rust Renderer -- scene types (given, complete).
+//! Project 1: The Rust Renderer - scene types (given, complete).
 //! JSON-deserializable via serde, matching scene_test.json's shape.
 
 use crate::vec3::Vec3;

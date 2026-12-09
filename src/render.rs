@@ -1,4 +1,4 @@
-//! Project 1: The Rust Renderer -- rendering core.
+//! Project 1: The Rust Renderer - rendering core.
 
 use crate::scene::{Scene, Sphere};
 use crate::vec3::{Ray, Vec3};
@@ -114,7 +114,7 @@ pub fn render_sequential(scene: &Scene) -> Vec<Pixel> {
 
 /// Parallel renderer: divide the image into row-band tiles, one per
 /// thread, each rendering into its own local buffer (no shared
-/// framebuffer lock -- see the Pro-Tips in the assignment).
+/// framebuffer lock - see the Pro-Tips in the assignment).
 pub fn render_parallel(scene: &Arc<Scene>, num_threads: usize) -> Vec<Pixel> {
     // TODO (Phase 3): divide [0, scene.height) into `num_threads`
     // contiguous row bands. Use std::thread::scope so each worker

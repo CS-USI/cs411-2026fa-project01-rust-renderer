@@ -1,4 +1,4 @@
-//! Project 1: The Rust Renderer -- Vec3 (given, complete).
+//! Project 1: The Rust Renderer - Vec3 (given, complete).
 
 use std::ops::{Add, Div, Mul, Neg, Sub};
 

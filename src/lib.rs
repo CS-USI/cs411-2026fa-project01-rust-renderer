@@ -1,4 +1,4 @@
-//! Project 1: The Rust Renderer -- library root.
+//! Project 1: The Rust Renderer - library root.
 
 pub mod render;
 pub mod scene;
